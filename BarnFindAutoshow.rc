@@ -1,0 +1,32 @@
+#include <winver.h>
+#include "version.h"
+
+1 VERSIONINFO
+FILEVERSION BARN_FIND_AUTOSHOW_WINDOWS_VERSION
+PRODUCTVERSION BARN_FIND_AUTOSHOW_WINDOWS_VERSION
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "Author", BARN_FIND_AUTOSHOW_AUTHOR
+            VALUE "CompanyName", BARN_FIND_AUTOSHOW_AUTHOR
+            VALUE "FileDescription", "Barn Finds in Autoshow"
+            VALUE "FileVersion", BARN_FIND_AUTOSHOW_VERSION
+            VALUE "InternalName", "BarnFindAutoshow"
+            VALUE "LegalCopyright", BARN_FIND_AUTOSHOW_AUTHOR
+            VALUE "OriginalFilename", "BarnFindAutoshow.dll"
+            VALUE "ProductName", "Barn Finds in Autoshow"
+            VALUE "ProductVersion", BARN_FIND_AUTOSHOW_VERSION
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

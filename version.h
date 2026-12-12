@@ -1,0 +1,5 @@
+#pragma once
+
+#define BARN_FIND_AUTOSHOW_VERSION "1.0.0"
+#define BARN_FIND_AUTOSHOW_WINDOWS_VERSION 1,0,0,0
+#define BARN_FIND_AUTOSHOW_AUTHOR "suderek"
